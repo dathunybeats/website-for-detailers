@@ -139,16 +139,16 @@ export default function Home() {
       {/* Navbar */}
       <nav className="absolute top-0 left-0 w-full z-30">
         <div className="max-w-7xl mx-auto flex justify-between items-center p-4 text-white">
-          <h1 className="text-2xl font-bold md:-ml-15">Auto Detailing Pro</h1>
+          <h1 className="text-2xl font-bold md:-ml-15">Nitro Detailing</h1>
           <div className="hidden md:flex space-x-6">
-            <a href="#home" className="hover:text-red-400">Home</a>
-            <a href="#services" className="hover:text-red-400">Services</a>
-            <a href="#about" className="hover:text-red-400">About</a>
-            <a href="#reviews" className="hover:text-red-400">Reviews</a>
-            <a href="#news" className="hover:text-red-400">News</a>
-            <a href="#contact" className="hover:text-red-400">Contact</a>
+            <a href="#home" className="hover:text-blue-400">Home</a>
+            <a href="#services" className="hover:text-blue-400">Services</a>
+            <a href="#about" className="hover:text-blue-400">About</a>
+            <a href="#reviews" className="hover:text-blue-400">Reviews</a>
+            <a href="#news" className="hover:text-blue-400">News</a>
+            <a href="#contact" className="hover:text-blue-400">Contact</a>
           </div>
-          <button className="bg-red-600 text-white px-6 py-2 hover:bg-red-700 tracking-wide">
+          <button className="bg-blue-600 text-white px-6 py-2 hover:bg-blue-700 tracking-wide">
             GET A QUOTE
           </button>
         </div>
@@ -158,7 +158,7 @@ export default function Home() {
       <nav className={`fixed top-0 left-0 w-full z-40 transition-transform duration-300 ease-out ${showStickyNav ? 'translate-y-0' : '-translate-y-full'}`}>
         <div className="backdrop-blur" style={{ backgroundColor: 'rgb(13, 12, 15)', borderBottom: '0' }}>
           <div className="max-w-7xl mx-auto flex justify-between items-center p-4 text-white">
-            <h1 className="text-2xl font-bold">Auto Detailing Pro</h1>
+            <h1 className="text-2xl font-bold">Nitro Detailing</h1>
             <div className="hidden md:flex space-x-6">
               <a href="#home" className="hover:text-red-400">Home</a>
               <a href="#services" className="hover:text-red-400">Services</a>
@@ -167,7 +167,7 @@ export default function Home() {
               <a href="#news" className="hover:text-red-400">News</a>
               <a href="#contact" className="hover:text-red-400">Contact</a>
             </div>
-            <button className="bg-red-600 text-white px-6 py-2 hover:bg-red-700 tracking-wide">
+            <button className="bg-blue-600 text-white px-6 py-2 hover:bg-blue-700 tracking-wide">
               GET A QUOTE
             </button>
           </div>
@@ -209,7 +209,7 @@ export default function Home() {
         <div className="z-20 w-full px-6 md:px-10 pb-0 sm:pb-2 md:pb-6 text-center md:text-left text-white">
           <div className="max-w-4xl reveal reveal-up">
             <p id="hero-kicker" className="text-[clamp(12px,3.5vw,18px)] uppercase text-white font-bold leading-none mb-1 md:ml-4 md:-mb-3">
-              FULL  SERVICE AND EXCELLENT QUALITY
+              MOBILE DETAILING AND VALETING
             </p>
             <h1 id="hero-title" className="font-black uppercase leading-none tracking-tight mb-4 text-[clamp(64px,18vw,260px)] whitespace-nowrap drop-shadow-lg">
               CAR DETAILING
@@ -217,7 +217,7 @@ export default function Home() {
             <div className="mt-4 md:hidden">
               <a
                 href="#contact"
-                className="inline-block bg-red-600 text-white px-8 py-4 uppercase tracking-wide hover:bg-red-700 transition-colors"
+                className="inline-block bg-blue-600 text-white px-8 py-4 uppercase tracking-wide hover:bg-blue-700 transition-colors"
               >
                 Book Now
               </a>
@@ -356,21 +356,21 @@ export default function Home() {
               <div className="uppercase tracking-widest text-white/70 text-sm mb-4">What we do</div>
                               <h2 className="text-5xl md:text-6xl font-extrabold leading-none mb-6">
                 FULL-SERVICE<br />
-                <span className="text-red-600">DETAILING FOR CARS</span>
+                <span className="text-blue-500">DETAILING FOR CARS</span>
               </h2>
-              <h3 className="text-2xl font-semibold mb-4">Welcome to DetailX!</h3>
+              <h3 className="text-2xl font-semibold mb-4">Welcome to Nitro Detailing!</h3>
               <p className="text-white/80 max-w-xl mb-8">
-                Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
-                veniam, quis nostrud exercitation ullamco.
+                Professional mobile detailing and valeting services across Kent & East Sussex. We specialize in maintenance valets and deep cleaning services, fully insured for your peace of mind.
               </p>
               <div className="flex items-center gap-4">
                 <div className="w-14 h-14 bg-white/5 border border-white/10 rounded flex items-center justify-center">
-                  {/* phone icon */}
+                  {/* email icon */}
                   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="w-6 h-6 text-white/90">
-                    <path d="M2.25 6.75c0-1.243 1.007-2.25 2.25-2.25h2.019c.98 0 1.84.63 2.14 1.563l.723 2.223a2.25 2.25 0 01-.52 2.287l-1.21 1.21a15.042 15.042 0 006.324 6.324l1.21-1.21a2.25 2.25 0 012.287-.52l2.223.723a2.25 2.25 0 011.563 2.14V19.5a2.25 2.25 0 01-2.25 2.25h-1.5C8.552 21.75 2.25 15.448 2.25 7.5v-0.75z"/>
+                    <path d="M1.5 8.67v8.58a3 3 0 003 3h15a3 3 0 003-3V8.67l-8.928 5.493a3 3 0 01-3.144 0L1.5 8.67z"/>
+                    <path d="M22.5 6.908V6.75a3 3 0 00-3-3h-15a3 3 0 00-3 3v.158l9.714 5.978a1.5 1.5 0 001.572 0L22.5 6.908z"/>
                   </svg>
                 </div>
-                <div className="text-xl font-semibold tracking-wide">0 800 555 44 33</div>
+                <div className="text-xl font-semibold tracking-wide">nitrodetailinguk@gmail.com</div>
               </div>
             </div>
 
@@ -399,7 +399,7 @@ export default function Home() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {/* Card 1 */}
             <div className="bg-[rgb(35,34,37)] px-10 py-12 text-center group cursor-pointer">
-              <div className="mx-auto mb-6 w-14 h-14 flex items-center justify-center text-red-500 group-hover:text-white transition-colors duration-300">
+              <div className="mx-auto mb-6 w-14 h-14 flex items-center justify-center text-blue-500 group-hover:text-white transition-colors duration-300">
                 <svg className="w-12 h-12" viewBox="0 0 64 64" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
                   <g>
                     <path d="M40.4,20.57a1.009,1.009,0,0,0-.95-.69H34.48l-1.53-4.72a1,1,0,0,0-1.9,0l-1.53,4.72H24.55a1.009,1.009,0,0,0-.95.69.991.991,0,0,0,.37,1.12l4.01,2.92-1.53,4.72a1,1,0,0,0,.36,1.12,1.022,1.022,0,0,0,1.18,0L32,27.53l4.01,2.92a1.086,1.086,0,0,0,.59.19,1.036,1.036,0,0,0,.59-.19,1,1,0,0,0,.36-1.12l-1.53-4.72,4.01-2.92A.991.991,0,0,0,40.4,20.57Zm-6.14,2.85a1.006,1.006,0,0,0-.37,1.12l.81,2.48-2.11-1.54a1.011,1.011,0,0,0-1.18,0L29.3,27.02l.81-2.48a1.006,1.006,0,0,0-.37-1.12l-2.11-1.54h2.61a.991.991,0,0,0,.95-.69L32,18.71l.81,2.48a.991.991,0,0,0,.95.69h2.61Z"/>
@@ -411,15 +411,15 @@ export default function Home() {
               <h3 className="text-xl font-extrabold tracking-wide">PREMIUM QUALITY</h3>
               <p className="text-white/70 mt-3">Sed do eiusmod tempor</p>
               <div className="flex items-center justify-center gap-1 mt-6">
-                <span className="w-1.5 h-1.5 rounded-full bg-white/40 group-hover:bg-red-500 transition-colors duration-300" />
-                <span className="w-1.5 h-1.5 rounded-full bg-white/40 group-hover:bg-red-500 transition-colors duration-300" />
-                <span className="w-1.5 h-1.5 rounded-full bg-white/40 group-hover:bg-red-500 transition-colors duration-300" />
+                <span className="w-1.5 h-1.5 rounded-full bg-white/40 group-hover:bg-blue-500 transition-colors duration-300" />
+                <span className="w-1.5 h-1.5 rounded-full bg-white/40 group-hover:bg-blue-500 transition-colors duration-300" />
+                <span className="w-1.5 h-1.5 rounded-full bg-white/40 group-hover:bg-blue-500 transition-colors duration-300" />
               </div>
             </div>
 
             {/* Card 2 */}
             <div className="bg-[rgb(35,34,37)] px-10 py-12 text-center group cursor-pointer">
-              <div className="mx-auto mb-6 w-14 h-14 flex items-center justify-center text-red-500 group-hover:text-white transition-colors duration-300">
+              <div className="mx-auto mb-6 w-14 h-14 flex items-center justify-center text-blue-500 group-hover:text-white transition-colors duration-300">
                 <svg className="w-12 h-12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <path d="M8 5.00005C7.01165 5.00082 6.49359 5.01338 6.09202 5.21799C5.71569 5.40973 5.40973 5.71569 5.21799 6.09202C5 6.51984 5 7.07989 5 8.2V17.8C5 18.9201 5 19.4802 5.21799 19.908C5.40973 20.2843 5.71569 20.5903 6.09202 20.782C6.51984 21 7.07989 21 8.2 21H15.8C16.9201 21 17.4802 21 17.908 20.782C18.2843 20.5903 18.5903 20.2843 18.782 19.908C19 19.4802 19 18.9201 19 17.8V8.2C19 7.07989 19 6.51984 18.782 6.09202C18.5903 5.71569 18.2843 5.40973 17.908 5.21799C17.5064 5.01338 16.9884 5.00082 16 5.00005M8 5.00005V7H16V5.00005M8 5.00005V4.70711C8 4.25435 8.17986 3.82014 8.5 3.5C8.82014 3.17986 9.25435 3 9.70711 3H14.2929C14.7456 3 15.1799 3.17986 15.5 3.5C15.8201 3.82014 16 4.25435 16 4.70711V5.00005M16 11H14M16 16H14M8 11L9 12L11 10M8 16L9 17L11 15" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                 </svg>
@@ -427,15 +427,15 @@ export default function Home() {
               <h3 className="text-xl font-extrabold tracking-wide">LICENSE & INSURANCE</h3>
               <p className="text-white/70 mt-3">Sed do eiusmod tempor</p>
               <div className="flex items-center justify-center gap-1 mt-6">
-                <span className="w-1.5 h-1.5 rounded-full bg-white/40 group-hover:bg-red-500 transition-colors duration-300" />
-                <span className="w-1.5 h-1.5 rounded-full bg-white/40 group-hover:bg-red-500 transition-colors duration-300" />
-                <span className="w-1.5 h-1.5 rounded-full bg-white/40 group-hover:bg-red-500 transition-colors duration-300" />
+                <span className="w-1.5 h-1.5 rounded-full bg-white/40 group-hover:bg-blue-500 transition-colors duration-300" />
+                <span className="w-1.5 h-1.5 rounded-full bg-white/40 group-hover:bg-blue-500 transition-colors duration-300" />
+                <span className="w-1.5 h-1.5 rounded-full bg-white/40 group-hover:bg-blue-500 transition-colors duration-300" />
               </div>
             </div>
 
             {/* Card 3 */}
             <div className="bg-[rgb(35,34,37)] px-10 py-12 text-center group cursor-pointer">
-              <div className="mx-auto mb-6 w-14 h-14 flex items-center justify-center text-red-500 group-hover:text-white transition-colors duration-300">
+              <div className="mx-auto mb-6 w-14 h-14 flex items-center justify-center text-blue-500 group-hover:text-white transition-colors duration-300">
                 <svg className="w-12 h-12" viewBox="0 0 436.38 436.381" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
                   <g>
                     <path d="M218.19,232c54.735,0,99.107-51.936,99.107-116c0-88.842-44.371-116-99.107-116c-54.736,0-99.107,27.158-99.107,116C119.083,180.064,163.455,232,218.19,232z"/>
@@ -446,15 +446,15 @@ export default function Home() {
               <h3 className="text-xl font-extrabold tracking-wide">CERTIFIED EXPERTS</h3>
               <p className="text-white/70 mt-3">Sed do eiusmod tempor</p>
               <div className="flex items-center justify-center gap-1 mt-6">
-                <span className="w-1.5 h-1.5 rounded-full bg-white/40 group-hover:bg-red-500 transition-colors duration-300" />
-                <span className="w-1.5 h-1.5 rounded-full bg-white/40 group-hover:bg-red-500 transition-colors duration-300" />
-                <span className="w-1.5 h-1.5 rounded-full bg-white/40 group-hover:bg-red-500 transition-colors duration-300" />
+                <span className="w-1.5 h-1.5 rounded-full bg-white/40 group-hover:bg-blue-500 transition-colors duration-300" />
+                <span className="w-1.5 h-1.5 rounded-full bg-white/40 group-hover:bg-blue-500 transition-colors duration-300" />
+                <span className="w-1.5 h-1.5 rounded-full bg-white/40 group-hover:bg-blue-500 transition-colors duration-300" />
               </div>
             </div>
 
             {/* Card 4 */}
             <div className="bg-[rgb(35,34,37)] px-10 py-12 text-center group cursor-pointer">
-              <div className="mx-auto mb-6 w-14 h-14 flex items-center justify-center text-red-500 group-hover:text-white transition-colors duration-300">
+              <div className="mx-auto mb-6 w-14 h-14 flex items-center justify-center text-blue-500 group-hover:text-white transition-colors duration-300">
                 <svg className="w-12 h-12" viewBox="0 0 512.000000 512.000000" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
                   <g transform="translate(0.000000,512.000000) scale(0.100000,-0.100000)">
                     <path d="M4137 5099 c-47 -25 -72 -77 -85 -181 -26 -210 -186 -374 -389 -400-43 -5 -97 -18 -120 -29 -108 -48 -108 -210 0 -258 23 -11 77 -23 119 -29 210-26 364 -180 390 -390 14 -106 38 -156 87 -182 51 -25 91 -25 142 0 49 26 73 76 87 182 26 210 180 364 390 390 106 14 156 38 182 87 40 79 12 167 -63 200-23 11 -77 24 -120 29 -203 26 -363 190 -389 400 -14 106 -38 156 -87 182 -50 25 -95 25 -144 -1z m147 -663 l73 -74 -73 -73 -74 -73 -74 73 -73 73 71 73c39 41 72 74 74 74 1 1 36 -32 76 -73z"/>
@@ -468,9 +468,9 @@ export default function Home() {
               <h3 className="text-xl font-extrabold tracking-wide">RANGE OF SERVICE</h3>
               <p className="text-white/70 mt-3">Sed do eiusmod tempor</p>
               <div className="flex items-center justify-center gap-1 mt-6">
-                <span className="w-1.5 h-1.5 rounded-full bg-white/40 group-hover:bg-red-500 transition-colors duration-300" />
-                <span className="w-1.5 h-1.5 rounded-full bg-white/40 group-hover:bg-red-500 transition-colors duration-300" />
-                <span className="w-1.5 h-1.5 rounded-full bg-white/40 group-hover:bg-red-500 transition-colors duration-300" />
+                <span className="w-1.5 h-1.5 rounded-full bg-white/40 group-hover:bg-blue-500 transition-colors duration-300" />
+                <span className="w-1.5 h-1.5 rounded-full bg-white/40 group-hover:bg-blue-500 transition-colors duration-300" />
+                <span className="w-1.5 h-1.5 rounded-full bg-white/40 group-hover:bg-blue-500 transition-colors duration-300" />
               </div>
             </div>
           </div>
@@ -544,8 +544,8 @@ export default function Home() {
       <section className="py-12 md:py-24 text-white reveal reveal-up" style={{ backgroundColor: 'rgb(13, 12, 15)' }}>
         <div className="max-w-6xl mx-auto px-6">
           <div className="text-center mb-8 md:mb-16">
-            {/* Red quotation marks */}
-            <div className="text-red-600 text-4xl md:text-6xl font-bold mb-4 md:mb-8">"</div>
+            {/* Blue quotation marks */}
+            <div className="text-blue-500 text-4xl md:text-6xl font-bold mb-4 md:mb-8">"</div>
             
             {/* Main testimonial text with side arrows */}
             <div className="flex items-center justify-center gap-4 md:gap-8 mb-6 md:mb-12">
@@ -630,7 +630,7 @@ export default function Home() {
                 {/* Top Content Block */}
                 <div className="p-6">
                   <div className="flex items-center gap-3 mb-4">
-                    <span className="bg-red-600 text-white px-3 py-1 text-sm font-semibold uppercase tracking-wide">
+                    <span className="bg-blue-600 text-white px-3 py-1 text-sm font-semibold uppercase tracking-wide">
                       DETAILING
                     </span>
                     <span className="text-white/80 text-sm">Jul 10, 2023</span>
@@ -667,7 +667,7 @@ export default function Home() {
                 {/* Top Content Block */}
                 <div className="p-6">
                   <div className="flex items-center gap-3 mb-4">
-                    <span className="bg-red-600 text-white px-3 py-1 text-sm font-semibold uppercase tracking-wide">
+                    <span className="bg-blue-600 text-white px-3 py-1 text-sm font-semibold uppercase tracking-wide">
                       DETAILING
                     </span>
                     <span className="text-white/80 text-sm">Jul 10, 2023</span>
@@ -704,7 +704,7 @@ export default function Home() {
                 {/* Top Content Block */}
                 <div className="p-6">
                   <div className="flex items-center gap-3 mb-4">
-                    <span className="bg-red-600 text-white px-3 py-1 text-sm font-semibold uppercase tracking-wide">
+                    <span className="bg-blue-600 text-white px-3 py-1 text-sm font-semibold uppercase tracking-wide">
                       DETAILING
                     </span>
                     <span className="text-white/80 text-sm">Jul 10, 2023</span>
@@ -790,7 +790,7 @@ export default function Home() {
                 </div>
 
                 {/* Submit */}
-                <button type="submit" className="inline-flex items-center gap-3 bg-red-600 hover:bg-red-700 text-white px-6 py-4 rounded-md font-semibold tracking-wide">
+                <button type="submit" className="inline-flex items-center gap-3 bg-blue-600 hover:bg-blue-700 text-white px-6 py-4 rounded-md font-semibold tracking-wide">
                   <Send className="w-4 h-4" />
                   Get in touch
                 </button>
@@ -808,25 +808,25 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4">
           <div className="grid md:grid-cols-4 gap-8">
             <div>
-              <h3 className="text-xl font-semibold mb-4 text-red-400">Auto Detailing Pro</h3>
-              <p>Professional auto detailing services for all vehicle types.</p>
+              <h3 className="text-xl font-semibold mb-4 text-blue-400">Nitro Detailing</h3>
+              <p>Mobile car detailing and valeting services across Kent & East Sussex. Fully insured professional service.</p>
             </div>
             <div>
               <h4 className="font-semibold mb-4">Services</h4>
               <ul className="space-y-2">
-                <li>Exterior Detailing</li>
-                <li>Interior Detailing</li>
-                <li>Paint Correction</li>
-                <li>Ceramic Coating</li>
+                <li>Mobile Valeting</li>
+                <li>Maintenance Plans</li>
+                <li>Deep Cleaning</li>
+                <li>Interior & Exterior</li>
               </ul>
             </div>
             <div>
               <h4 className="font-semibold mb-4">Quick Links</h4>
               <ul className="space-y-2">
-                <li><a href="#home" className="hover:text-red-400">Home</a></li>
-                <li><a href="#services" className="hover:text-red-400">Services</a></li>
-                <li><a href="#about" className="hover:text-red-400">About</a></li>
-                <li><a href="#contact" className="hover:text-red-400">Contact</a></li>
+                <li><a href="#home" className="hover:text-blue-400">Home</a></li>
+                <li><a href="#services" className="hover:text-blue-400">Services</a></li>
+                <li><a href="#about" className="hover:text-blue-400">About</a></li>
+                <li><a href="#contact" className="hover:text-blue-400">Contact</a></li>
               </ul>
             </div>
             <div>
@@ -839,7 +839,7 @@ export default function Home() {
             </div>
           </div>
           <div className="border-t border-gray-700 mt-8 pt-8 text-center">
-            <p>&copy; 2024 Auto Detailing Pro. All rights reserved.</p>
+            <p>&copy; 2024 Nitro Detailing. All rights reserved.</p>
           </div>
         </div>
       </footer>
@@ -849,7 +849,7 @@ export default function Home() {
         type="button"
         onClick={() => setIsChatOpen((o) => !o)}
         aria-label="Live chat"
-        className="fixed bottom-10 md:bottom-24 right-6 z-50 w-12 h-12 rounded-full bg-red-600 text-white shadow-lg flex items-center justify-center hover:bg-red-700 transition-colors"
+        className="fixed bottom-10 md:bottom-24 right-6 z-50 w-12 h-12 rounded-full bg-blue-600 text-white shadow-lg flex items-center justify-center hover:bg-blue-700 transition-colors"
       >
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="w-6 h-6">
           <path strokeLinecap="round" strokeLinejoin="round" d="M21 12c0 4.418-4.03 8-9 8-1.27 0-2.49-.2-3.6-.57-.28-.09-.59-.07-.86.05L3 20l.64-3.18c.05-.25 0-.5-.13-.72C3.56 14.68 3 13.38 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8Z"/>
@@ -879,7 +879,7 @@ export default function Home() {
                 <span
                   className={
                     'inline-block px-3 py-2 rounded-lg max-w-[85%] ' +
-                    (m.role === 'user' ? 'bg-red-600' : 'bg-white/10')
+                    (m.role === 'user' ? 'bg-blue-600' : 'bg-white/10')
                   }
                 >
                   {m.content}
@@ -896,7 +896,7 @@ export default function Home() {
             />
             <button
               type="submit"
-              className="bg-red-600 hover:bg-red-700 text-white px-3 py-2 rounded text-sm"
+              className="bg-blue-600 hover:bg-blue-700 text-white px-3 py-2 rounded text-sm"
             >
               Send
             </button>

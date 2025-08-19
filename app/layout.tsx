@@ -35,10 +35,10 @@ const barlowCondensed = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Auto Detailing Pro - Professional Car Detailing Services",
-  description: "Premium car detailing services including ceramic coating, paint protection, interior cleaning, and full-service auto detailing. Professional results guaranteed.",
-  keywords: "car detailing, auto detailing, ceramic coating, paint protection, interior cleaning, car wash, professional detailing",
-  authors: [{ name: "Auto Detailing Pro" }],
+  title: "Nitro Detailing - Mobile Car Detailing Kent & East Sussex",
+  description: "Professional mobile car detailing and valeting services across Kent & East Sussex. Maintenance valets, deep cleaning, fully insured. Contact: nitrodetailinguk@gmail.com",
+  keywords: "mobile car detailing, kent car detailing, east sussex valeting, maintenance valets, deep cleaning, mobile car wash, nitro detailing",
+  authors: [{ name: "Nitro Detailing" }],
   viewport: "width=device-width, initial-scale=1",
 };
 
